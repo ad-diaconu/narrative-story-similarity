@@ -1,0 +1,10 @@
+matplotlib==3.10.8
+numpy==2.4.4
+pandas==3.0.2
+scikit_learn==1.8.0
+seaborn==0.13.2
+sentence_transformers==5.4.1
+spacy==3.8.14
+textblob==0.20.0
+textstat==0.7.13
+tqdm==4.67.3
